@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoMaster Academy | Peşəkar Kripto Ticarət Təlimləri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap');
+        
+        :root {
+            --neon-blue: #00f2ff;
+            --neon-purple: #9d00ff;
+            --dark-bg: #0a0a0f;
+            --darker-bg: #07070b;
+            --card-bg: #121218;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark-bg);
+            color: #e0e0e0;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(10, 10, 15, 0.8), rgba(10, 10, 15, 0.9)), 
+                        url('http://static.photos/technology/1200x630/42') no-repeat center center;
+            background-size: cover;
+        }
+        
+        .service-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(157, 0, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(157, 0, 255, 0.4);
+            border-color: var(--neon-purple);
+        }
+        
+        .neon-btn {
+            background: linear-gradient(90deg, var(--neon-purple), var(--neon-blue));
+            color: white;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .neon-btn:hover {
+            box-shadow: 0 0 10px var(--neon-purple), 0 0 20px var(--neon-blue);
+        }
+        
+        .glow-text {
+            text-shadow: 0 0 5px rgba(0, 242, 255, 0.3);
+        }
+        
+        .crypto-icon {
+            filter: drop-shadow(0 0 5px rgba(0, 242, 255, 0.5));
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background: var(--neon-blue);
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <!-- Navigation -->
+    <nav class="bg-gray-800 shadow-sm py-4">
+        <div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img src="https://i.postimg.cc/N9X7kjwx/logo.png" alt="BullTrader Academy Logo" class="w-10 h-10">
+                <span class="text-xl font-bold text-white">BullTrader Academy</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#haqqimda" class="text-gray-300 hover:text-blue-400">Haqqımda</a>
+                <a href="#xidmetler" class="text-gray-300 hover:text-blue-400">Xidmətlər</a>
+                <a href="#elaqe" class="text-gray-300 hover:text-blue-400">Əlaqə</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu" class="w-6 h-6 text-white"></i>
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-32 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 glow-text" data-aos="fade-down">
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-blue-400">
+                    BullTrader Academy ilə Kriptoda Uğur
+                </span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-300" data-aos="fade-down" data-aos-delay="100">
+                <span class="font-bold text-blue-300">5 illik təcrübə</span> və <span class="font-bold text-purple-300">sübut edilmiş strategiyalar</span>
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4" data-aos="fade-up" data-aos-delay="200">
+                <a href="#xidmetler" class="bg-white text-blue-600 hover:bg-gray-100 font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Xidmətlərimiz
+                </a>
+                <a href="#elaqe" class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-600 font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Əlaqə
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="haqqimda" class="py-20 px-4 max-w-6xl mx-auto bg-gray-800 rounded-xl">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-aos="fade-up">Haqqımda</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <img src="http://static.photos/finance/640x360/42" alt="Trading Experience" class="rounded-lg shadow-xl w-full">
+            </div>
+            <div data-aos="fade-left">
+                <p class="text-lg text-gray-300 mb-6">
+                    Mən 5 ildir ki, kripto valyuta bazarında peşəkar treyder kimi fəaliyyət göstərirəm. Hər ay təxminən 40 real ticarət əməliyyatı həyata keçirirəm və həm uzunmüddətli (swing), həm də qısamüddətli (scalp) ticarət strategiyalarından istifadə edirəm.
+                </p>
+                <p class="text-lg text-gray-300">
+                    Təcrübələrimi və biliklərimi sizinlə bölüşmək üçün BullTrader Academy-ni yaratdım. Burada siz həm yeni başlayanlar, həm də təcrübəli treyderlər üçün faydalı dərslər və strategiyalar tapa bilərsiniz.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section id="xidmetler" class="py-20 px-4 bg-darker-bg">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4" data-aos="fade-up">Xidmətlər</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Sizin üçün hazırladığım xidmətlər
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="service-card p-8 rounded-xl transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-blue-400 mb-4">
+                        <i data-feather="users" class="w-10 h-10 crypto-icon"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Aylıq Qrup Abunəliyi</h3>
+                    <p class="text-gray-400 mb-6">
+                        Hər ay <span class="text-blue-300 font-medium">40-dan çox real ticarət əməliyyatı</span>, gündəlik bazar analizləri və eksklüziv məzmun.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-3xl font-bold text-white">$50</span>
+                        <button onclick="togglePaymentOptions('subscription')" class="neon-btn font-bold py-2 px-6 rounded-lg transition duration-300">
+                            İndi Al
+                        </button>
+                    </div>
+                    <div id="subscription-payment-options" class="hidden bg-gray-900 p-4 rounded-lg mt-4 border border-gray-800">
+                        <p class="text-sm text-gray-400 mb-3">Ödənişlər yalnız USDT (TRC20) ilə qəbul edilir</p>
+                        <div class="bg-gray-800 p-3 rounded-lg mb-3">
+                            <p class="text-xs text-gray-400 mb-1">USDT TRC20 ünvanı:</p>
+                            <p class="text-blue-300 font-mono break-all">TEaKnXuwGaEMLNFDkdpX9RquT3xUvZPuSa</p>
+                        </div>
+                        <button onclick="copyAddress()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 flex items-center justify-center">
+                            <i data-feather="copy" class="w-4 h-4 mr-2"></i>
+                            <span>Ünvanı Köçür</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="service-card bg-gray-800 p-8 rounded-xl shadow-md transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-blue-400 mb-4">
+                        <i data-feather="book-open" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Ticarət Dərsləri</h3>
+                    <p class="text-gray-300 mb-6">
+                        Tam kurs: texniki analiz, risk idarəçiliyi, psixologiya və s. Daimi yenilənən video dərslər.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-3xl font-bold text-white">$200</span>
+                        <button onclick="togglePaymentOptions('course')" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                            İndi Al
+                        </button>
+                    </div>
+                    <div id="course-payment-options" class="hidden bg-gray-700 p-4 rounded-lg mt-4">
+                        <p class="text-sm text-gray-300 mb-3">Ödənişlər yalnız USDT (TRC20) ilə qəbul edilir</p>
+                        <div class="bg-gray-800 p-3 rounded-lg mb-3">
+                            <p class="text-xs text-gray-400 mb-1">USDT TRC20 ünvanı:</p>
+                            <p class="text-blue-300 font-mono break-all">TEaKnXuwGaEMLNFDkdpX9RquT3xUvZPuSa</p>
+                        </div>
+                        <button onclick="copyAddress()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 flex items-center justify-center">
+                            <i data-feather="copy" class="w-4 h-4 mr-2"></i>
+                            <span>Ünvanı Köçür</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="elaqe" class="py-20 px-4 bg-darker-bg">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 glow-text" data-aos="fade-up">Əlaqə</h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-purple-400 to-blue-400 mx-auto mb-8"></div>
+            <p class="text-gray-400 max-w-2xl mx-auto mb-8" data-aos="fade-up" data-aos-delay="100">
+                Suallarınız var? Birbaşa mənimlə əlaqə saxlaya bilərsiniz.
+            </p>
+            <a href="#" id="telegram-link" class="inline-block neon-btn font-bold py-3 px-8 rounded-lg transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                <i data-feather="send" class="w-5 h-5 inline mr-2"></i> Telegramda Yaz
+            </a>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 px-4 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                    <img src="https://i.postimg.cc/N9X7kjwx/logo.png" alt="BullTrader Academy Logo" class="w-8 h-8">
+                    <span class="text-lg font-bold">BullTrader Academy</span>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    © 2023 BullTrader Academy. Bütün hüquqlar qorunur.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Initialize AOS and Feather Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            feather.replace();
+        });
+        // Toggle payment options
+        function togglePaymentOptions(type) {
+            const element = document.getElementById(`${type}-payment-options`);
+            element.classList.toggle('hidden');
+            
+            // Close other payment options if open
+            const allOptions = document.querySelectorAll('[id$="-payment-options"]');
+            allOptions.forEach(option => {
+                if (option.id !== `${type}-payment-options`) {
+                    option.classList.add('hidden');
+                }
+            });
+        }
+        // Telegram link (to be updated with actual link)
+        document.getElementById('telegram-link').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.open('https://t.me/feti_010', '_blank');
+        });
+        // Copy address function
+        function copyAddress() {
+            const address = 'TEaKnXuwGaEMLNFDkdpX9RquT3xUvZPuSa';
+            navigator.clipboard.writeText(address).then(() => {
+                alert('USDT ünvanı köçürüldü: ' + address);
+            });
+        }
+    </script>
+</body>
+</html>
